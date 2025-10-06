@@ -1,0 +1,282 @@
+
+.admin-dashboard-customers-wrapper {
+  padding: 28px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f6f8fb;
+  min-height: 100vh;
+}
+
+
+.admin-dashboard-customers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.admin-dashboard-customers-heading {
+  font-size: 22px;
+  margin: 0;
+  color: #222;
+}
+
+.admin-dashboard-customers-sub {
+  margin: 4px 0 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+
+.admin-dashboard-customers-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.admin-dashboard-customers-filters {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.admin-dashboard-customers-input {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #e6e8ee;
+  background: white;
+  font-size: 13px;
+  min-width: 160px;
+  outline: none;
+  box-shadow: 0 1px 2px rgba(16,24,40,0.03);
+}
+
+
+.admin-dashboard-customers-filter-btn,
+.admin-dashboard-customers-clear-btn {
+  background: white;
+  border: 1px solid #e6e8ee;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  box-shadow: 0 2px 6px rgba(16,24,40,0.03);
+}
+
+.admin-dashboard-customers-clear-btn {
+  color: #666;
+}
+
+
+.admin-dashboard-customers-add-btn {
+  background: linear-gradient(180deg, #4b6ef6 0%, #3457d6 100%);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(52,87,214,0.14);
+}
+
+
+.admin-dashboard-customers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.admin-dashboard-customers-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(16,24,40,0.04);
+  box-shadow: 0 6px 18px rgba(17,24,39,0.06);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-dashboard-customers-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(17,24,39,0.10);
+}
+
+.admin-dashboard-customers-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.admin-dashboard-customers-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.admin-dashboard-customers-card-id {
+  font-size: 12px;
+  color: #9aa1b2;
+}
+
+
+.admin-dashboard-customers-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-dashboard-customers-email {
+  font-size: 14px;
+  color: #0f1724;
+  font-weight: 600;
+}
+
+.admin-dashboard-customers-phone {
+  font-size: 13px;
+  color: #58606e;
+}
+
+
+.admin-dashboard-customers-card-footer {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.admin-dashboard-customers-edit-btn,
+.admin-dashboard-customers-delete-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.admin-dashboard-customers-edit-btn {
+  background: #fff;
+  color: #184ee6;
+  border: 1px solid rgba(24,78,230,0.12);
+  box-shadow: 0 6px 18px rgba(24,78,230,0.06);
+}
+
+.admin-dashboard-customers-delete-btn {
+  background: #fff;
+  color: #d14343;
+  border: 1px solid rgba(209,67,67,0.08);
+  box-shadow: 0 6px 18px rgba(209,67,67,0.04);
+}
+
+
+.admin-dashboard-customers-empty {
+  grid-column: 1/-1;
+  text-align: center;
+  color: #666;
+  padding: 36px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #eef0f3;
+}
+
+
+.admin-dashboard-customers-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(12,18,30,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+}
+
+.admin-dashboard-customers-modal {
+  width: 520px;
+  max-width: calc(100% - 40px);
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(12,18,30,0.2);
+  border: 1px solid rgba(16,24,40,0.04);
+}
+
+.admin-dashboard-customers-modal-title {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.admin-dashboard-customers-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-dashboard-customers-label {
+  font-size: 13px;
+  color: #444;
+}
+
+.admin-dashboard-customers-field {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e6e8ee;
+  background: white;
+  font-size: 14px;
+  outline: none;
+}
+
+
+.admin-dashboard-customers-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.admin-dashboard-customers-cancel-btn {
+  background: #fff;
+  border: 1px solid #e6e8ee;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.admin-dashboard-customers-save-btn {
+  background: linear-gradient(180deg, #3e7bff 0%, #335fd6 100%);
+  color: white;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(51,95,214,0.14);
+}
+
+
+.admin-dashboard-customers-delete-confirm-btn {
+  background: #ff5b5b;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .admin-dashboard-customers-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .admin-dashboard-customers-actions {
+    justify-content: space-between;
+  }
+  .admin-dashboard-customers-filters {
+    flex-wrap: wrap;
+  }
+  .admin-dashboard-customers-input { width: 100%; }
+}
